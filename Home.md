@@ -3,8 +3,11 @@
 Below is a plot showing the code's performance using this set of initial conditions:
 
 Left pressure = 1000, right pressure = 0.01
+
 Left and right density = 1.0
+
 Left and right velocity along the grid = 0.0
+
 Left and right velocity perpencidular to the grid = 0.0
 
 **Above: pressure, middle: density, below: velocity along the grid. Horizontal axis is position along the grid.**
@@ -16,8 +19,11 @@ This is a challenging problem, albeit less so than the second plot below. As can
 A more challenging problem:
 
 Left pressure = 1000, right pressure = 0.01
+
 Left and right density = 1.0
+
 Left and right velocity along the grid = 0.0
+
 Left and right velocity perpencidular to the grid = 0.99 (or 99% light speed - it is standard practice to normalize units such that the speed of light, c, is equal to 1.0)
 
 **Above: velocity along the grid, below: velocity perpendicular to the grid. Horizontal axis is space along the grid.**
