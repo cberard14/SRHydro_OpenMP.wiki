@@ -10,6 +10,9 @@ Left and right velocity along the grid = 0.0
 
 Left and right velocity perpencidular to the grid = 0.0
 
+NOTE: Analytic solution created with the program here:
+ https://github.com/cberard14/Python_SpecialRelativistic_RiemannCodes/blob/master/SR_Riemann_AnalyticSolution.py
+
 **Above: pressure, middle: density, below: velocity along the grid. Horizontal axis is position along the grid.**
 
 ![](https://s15.postimg.org/tye8vho5n/hydrocppout_nosideflow.png)
